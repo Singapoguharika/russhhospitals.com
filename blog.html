@@ -1,0 +1,1420 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Russh Hospitals</title>
+  <link rel="icon" href="/images/fav.jpg" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L3H81MKJ6J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-L3H81MKJ6J');
+</script>
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather&family=Open+Sans&family=Playfair+Display&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    body {
+      font-family: "Open Sans", sans-serif;
+      background-color: #ffffff;
+      color: #111827;
+    }
+    h1, h2, h3, h4 ,h5 ,h6{
+      font-family: "Playfair Display", serif;
+    }
+    /* Department dropdown grid lines */
+    .department-dropdown {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    .department-dropdown a {
+      padding: 0.25rem 0.5rem;
+      display: block;
+      border-right: 1px solid #d1d5db; /* Tailwind gray-300 */
+      border-bottom: 1px solid #d1d5db;
+      color: #2f9192; /* teal-green */
+      text-decoration: none;
+      transition: color 0.2s;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .department-dropdown a:hover {
+      color: #2b8f90; /* darker teal-green */
+    }
+    .department-dropdown a:nth-child(3n) {
+      border-right: none;
+    }
+    .department-dropdown tr:last-child a {
+      border-bottom: none;
+    }
+    /* Larger rectangular logo background horizontal */
+    .logo-container {
+
+     /* rounded-md */
+      display: inline-flex;
+      align-items: center;
+    }
+    /* Mobile menu full width */
+    #mobile-menu {
+      width: 100vw !important;
+      max-width: 100vw !important;
+      left: 0 !important;
+      border-radius: 0 !important;
+    }
+    /* Hide topbar on mobile */
+    @media (max-width: 767px) {
+      #topbar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+  <!-- Top bar (desktop only) -->
+  <div
+    id="topbar"
+    class="bg-[#2F9192] text-white text-sm flex items-center justify-between px-4 sm:px-6 md:px-10 py-2 sticky top-0 z-40"
+  >
+    <div class="flex items-center space-x-6">
+      <a
+      href="https://maps.google.com/?q=Suchitra+Circle+Hyderabad"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="flex items-center space-x-1 cursor-pointer font-bold select-none"
+      tabindex="0"
+      aria-label="View Suchitra location on map"
+      >
+      <i class="fas fa-map-marker-alt text-white"></i>
+      <span>Suchitra</span>
+      </a>
+      <a
+      href="tel:
++91-88866 11108"
+      class="flex items-center space-x-1 font-bold"
+      aria-label="Call us"
+      >
+      <i class="fas fa-phone-alt text-white"></i>
+      <span>
++91-88866 11108</span>
+      </a>
+      <a
+      href="mailto:info@russhhospitals.com"
+      class="flex items-center space-x-1 font-bold"
+      aria-label="Email us"
+      >
+      <i class="fas fa-envelope text-white"></i>
+      <span>info@russhhospitals.com</span>
+      </a>
+    </div>
+     <div class="flex items-center space-x-3">
+      <a
+      class="w-9 h-9 rounded-full bg-blue-700 flex items-center justify-center hover:opacity-90"
+      href="https://www.facebook.com/russhhospital"
+      target="_blank"
+      aria-label="Facebook"
+      >
+      <i class="fab fa-facebook-f text-white text-lg"></i>
+      </a>
+      <a
+      class="w-9 h-9 rounded-full bg-pink-500 flex items-center justify-center hover:opacity-90"
+      href="https://www.instagram.com/russhhospital"
+      target="_blank"
+      aria-label="Instagram"
+      >
+      <i class="fab fa-instagram text-white text-lg"></i>
+      </a>
+      <a
+      class="w-9 h-9 rounded-full bg-red-600 flex items-center justify-center hover:opacity-90"
+      href="https://www.youtube.com/@russhsuperspecialityhospital"
+      target="_blank"
+      aria-label="YouTube"
+      >
+      <i class="fab fa-youtube text-white text-lg"></i>
+      </a>
+    </div>
+  </div>
+  <!-- Navbar -->
+  <nav class="sticky top-0 z-50 bg-white shadow-sm">
+    <div
+      class="relative flex items-center justify-between px-4 sm:px-6 md:px-10 py-6 max-w-screen-2xl mx-auto"
+    >
+     <a
+        aria-label="Russh Hospitals Home"
+        class="logo-container"
+        href="https://russhhospital.com/"
+      >
+        <img
+          alt="Logo with 3 human figures in blue and purple and text Russh Hospitals in purple"
+          class="h-20 w-auto"
+          height="80"
+          src="/images/russhlogo.jpg"
+          width="170"
+          draggable="false"
+        />
+      </a>
+      <button
+        aria-label="Toggle menu"
+        class="md:hidden text-[#2F9192] focus:outline-none"
+        id="menu-btn"
+      >
+        <svg
+          class="w-8 h-8"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M4 6h16M4 12h16M4 18h16"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+        </svg>
+      </button>
+      <ul
+        class="hidden md:flex items-center space-x-6 text-[#2F9192] text-base font-bold select-none"
+      >
+        <li>
+          <a
+            class="text-[#2F9192] font-bold hover:text-[#2B8F90]"
+            data-close-menu=""
+            href="/"
+            >Home</a
+          >
+        </li>
+        <li>
+          <a
+            class="hover:text-[#2B8F90] font-bold"
+            data-close-menu=""
+            href="/about-us"
+            >About</a
+          >
+        </li>
+        <li class="relative" tabindex="0" id="departments-parent">
+          <button
+            aria-expanded="false"
+            aria-haspopup="true"
+            class="flex items-center space-x-1 text-[#2F9192] hover:text-[#2B8F90] font-bold"
+            id="desktop-departments-btn"
+            aria-controls="desktop-departments-menu"
+          >
+            <span>Departments</span>
+            <i class="fas fa-chevron-down text-sm"></i>
+          </button>
+          <div
+            id="desktop-departments-menu"
+            class="absolute top-full left-0 mt-2 w-[600px] bg-white rounded-lg shadow-lg p-0 text-[#2F9192] text-base font-bold z-50 invisible opacity-0 transition-opacity duration-200 border border-gray-300"
+            role="menu"
+            aria-label="Departments dropdown"
+          >
+          <table class="department-dropdown" role="none">
+  <tbody>
+    <tr role="none">
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/cardiology">Cardiology</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/criticalcare-team">CriticalCare Team</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/dermatology">Dermatology</a>
+      </td>
+    </tr>
+    <tr role="none">
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/Ent">ENT</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/general-medicine">General Medicine</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/general-surgery">General Surgery</a>
+      </td>
+    </tr>
+    <tr role="none">
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/gynaecology-obstetrics">Gynaecology</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/gastroenterology">Gastroenterology</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/medical-oncology">Medical Oncology</a>
+      </td>
+    </tr>
+    <tr role="none">
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/neurosurgery">Neurosurgery</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/nephrology">Nephrology</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/orthopaedics">Orthopaedic</a>
+      </td>
+    </tr>
+    <tr role="none">
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/plastic-surgery">Plastic Surgery</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/pulmonology">Pulmonology</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/pain-management">Pain management</a>
+      </td>
+    </tr>
+    <tr role="none">
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/pediatric">Pediatric</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/medical-oncology">surgical oncology</a>
+      </td>
+      <td role="none">
+        <a role="menuitem" data-close-menu="" href="/department/urology">Urology</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+          </div>
+        </li>
+         <li>
+          <a
+            class="hover:text-[#2B8F90] font-bold"
+            data-close-menu=""
+            href="/doctors"
+            >Doctors</a
+          >
+        </li>
+        <li>
+          <a class="hover:text-[#2B8F90] font-bold" data-close-menu="" href="/blog"
+            >Blog</a
+          >
+        </li>
+        <li class="relative" tabindex="0" id="more-parent">
+          <button
+            aria-expanded="false"
+            aria-haspopup="true"
+            class="flex items-center space-x-1 hover:text-[#2B8F90] font-bold"
+            id="desktop-more-btn"
+            aria-controls="desktop-more-menu"
+          >
+            <span>More</span>
+            <i class="fas fa-chevron-down text-sm"></i>
+          </button>
+          <div
+            id="desktop-more-menu"
+            class="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-lg p-2 text-[#2F9192] text-base font-bold z-50 invisible opacity-0 transition-opacity duration-200 border border-gray-300"
+            role="menu"
+            aria-label="More dropdown"
+          >
+              <a
+              role="menuitem"
+              class="block px-3 py-1 rounded hover:bg-[#2D9091] hover:text-white transition cursor-pointer"
+              href="/healthpackages"
+              data-close-menu=""
+              >Health Packages</a
+            >
+            <a
+              role="menuitem"
+              class="block px-3 py-1 rounded hover:bg-[#2D9091] hover:text-white transition cursor-pointer"
+              href="/insurance"
+              data-close-menu=""
+              >Insurance</a
+            >
+            <a
+              role="menuitem"
+              class="block px-3 py-1 rounded hover:bg-[#2D9091] hover:text-white transition cursor-pointer"
+              href="/gallery"
+              data-close-menu=""
+              >Gallery</a
+            >
+            <a
+              role="menuitem"
+              class="block px-3 py-1 rounded hover:bg-[#2D9091] hover:text-white transition cursor-pointer"
+              href="/testimonals"
+              data-close-menu=""
+              >Testimonials</a
+            >
+            <a
+              role="menuitem"
+              class="block px-3 py-1 rounded hover:bg-[#2D9091] hover:text-white transition cursor-pointer"
+              href="/contactus"
+              data-close-menu=""
+              >Contact</a
+            >
+            <a
+              role="menuitem"
+              class="block px-3 py-1 rounded hover:bg-[#2D9091] hover:text-white transition cursor-pointer"
+              href="/careers"
+              data-close-menu=""
+              >Careers</a
+            >
+            <a
+              role="menuitem"
+              class="block px-3 py-1 rounded hover:bg-[#2D9091] hover:text-white transition cursor-pointer"
+              href="/faqs"
+              data-close-menu=""
+              >FAQs</a
+            >
+            
+          </div>
+        </li>
+        <li>
+            <a
+            class="hover:text-[#2B8F90] font-bold"
+            data-close-menu=""
+            href="/contactus"
+            >Contact Us</a
+          >
+          
+        </li>
+      </ul>
+      <a
+        class="hidden md:inline-block bg-[#2F9192] text-white font-bold rounded-full px-6 py-3 hover:bg-[#2B8F90] transition"
+        data-close-menu=""
+        href="/bookappointment"
+        >Book Appointment</a
+      >
+    </div>
+  </nav>
+  <!-- Mobile menu -->
+  <div
+    class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden"
+    id="mobile-menu-backdrop"
+  ></div>
+  <div
+    aria-label="Mobile menu"
+    aria-modal="true"
+    class="fixed top-0 left-0 h-full bg-white shadow-lg z-50 transform -translate-x-full transition-transform duration-300"
+    id="mobile-menu"
+    role="dialog"
+  >
+    <div class="flex items-center justify-between px-4 py-4 border-b border-gray-200">
+     <a
+        aria-label="Russh Hospitals Home"
+        class="logo-container"
+        href="https://russhhospital.com/"
+      >
+        <img
+          alt="Logo with 3 human figures in blue and purple and text Russh Hospitals in purple"
+          class="h-20 w-auto"
+          height="80"
+          src="/images/russhlogo.jpg"
+          width="170"
+          draggable="false"
+        />
+      </a>
+      <button
+        aria-label="Close menu"
+        class="text-[#2F9192] focus:outline-none"
+        id="menu-close-btn"
+      >
+        <svg
+          class="w-8 h-8"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M6 18L18 6M6 6l12 12"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          ></path>
+        </svg>
+      </button>
+    </div>
+    <ul
+      class="flex flex-col px-4 py-6 space-y-4 text-[#2F9192] text-base font-bold"
+    >
+      <li>
+        <a
+          class="text-[#2F9192] font-bold hover:text-[#2B8F90]"
+          data-close-menu=""
+          href="/"
+          >Home</a
+        >
+      </li>
+      <li>
+        <a
+          class="hover:text-[#2B8F90] font-bold"
+          data-close-menu=""
+          href="/about-us"
+          >About</a
+        >
+      </li>
+      <li>
+        <button
+          aria-expanded="false"
+          aria-haspopup="true"
+          class="w-full flex justify-between items-center text-[#2F9192] hover:text-[#2B8F90] font-bold"
+          id="mobile-departments-btn"
+          aria-controls="mobile-departments-menu"
+        >
+          <span>Departments</span>
+          <i
+            class="fas fa-chevron-down text-sm transition-transform duration-300"
+            id="mobile-departments-icon"
+          ></i>
+        </button>
+        <div
+  class="mt-2 pl-4 grid grid-cols-1 gap-y-2 max-h-0 overflow-hidden transition-all duration-300"
+  id="mobile-departments-menu"
+  role="menu"
+  aria-label="Mobile Departments dropdown"
+>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/general-surgery">General Surgery</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/general-medicine">General Medicine</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/orthopaedics">Orthopaedics</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/gynaecology-obstetrics">gynaecology-obstetrics</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/pediatric">Pediatrics</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/medical-oncology">Medical Oncology</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/Ent">ENT</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/dermatology">Dermatology</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/cardiology">Cardiology</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/neurosurgery">Neurosurgery</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/gastroenterology">Gastroenterology</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/pain-management">Pain Management</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/plastic-surgery">Plastic Surgery</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/urology">Urology</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/nephrology">Nephrology</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/pulmonology">Pulmonology</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/medical-oncology">Medical Oncology</a>
+  <a role="menuitem" class="block hover:text-[#2B8F90]" data-close-menu="" href="/department/surgical-oncology">Surgical Oncology</a>
+</div>
+
+      </li>
+      <li>
+        <a
+          class="hover:text-[#2B8F90] font-bold"
+          data-close-menu=""
+          href="/doctors"
+          >Doctors</a
+        >
+      </li>
+      <li>
+        <a
+          class="hover:text-[#2B8F90] font-bold"
+          data-close-menu=""
+          href="/blog"
+          >Blog</a
+        >
+      </li>
+      <li>
+        <button
+          aria-expanded="false"
+          aria-haspopup="true"
+          class="w-full flex justify-between items-center text-[#2F9192] hover:text-[#2B8F90] font-bold"
+          id="mobile-more-btn"
+          aria-controls="mobile-more-menu"
+        >
+          <span>More</span>
+          <i
+            class="fas fa-chevron-down text-sm transition-transform duration-300"
+            id="mobile-more-icon"
+          ></i>
+        </button>
+        <div
+          id="mobile-more-menu"
+          class="mt-2 pl-4 max-h-0 overflow-hidden transition-all duration-300 flex flex-col space-y-2"
+          role="menu"
+          aria-label="Mobile More dropdown"
+        >
+          <a
+            role="menuitem"
+            class="block hover:text-[#2B8F90]"
+            data-close-menu=""
+            href="/healthpackages"
+            >Health Packages</a
+          >
+          <a
+            role="menuitem"
+            class="block hover:text-[#2B8F90]"
+            data-close-menu=""
+            href="/insurance"
+            >Insurance</a
+          >
+          <a
+            role="menuitem"
+            class="block hover:text-[#2B8F90]"
+            data-close-menu=""
+            href="/gallery"
+            >Gallery</a
+          >
+          <a
+            role="menuitem"
+            class="block hover:text-[#2B8F90]"
+            data-close-menu=""
+            href="/testimonals"
+            >Testimonials</a
+          >
+          <a
+            role="menuitem"
+            class="block hover:text-[#2B8F90]"
+            data-close-menu=""
+            href="/contactus"
+            >Contact</a
+          >
+          <a
+            role="menuitem"
+            class="block hover:text-[#2B8F90]"
+            data-close-menu=""
+            href="/careers"
+            >Careers</a
+          >
+          <a
+            role="menuitem"
+            class="block hover:text-[#2B8F90]"
+            data-close-menu=""
+            href="/faqs"
+            >FAQs</a
+          >
+          
+        </div>
+      </li>
+      <li>
+        <a
+          class="hover:text-[#2B8F90] font-bold"
+          data-close-menu=""
+          href="/contactus"
+          >Contact Us</a
+        >
+      </li>
+      <li>
+        <a
+          class="block bg-[#2F9192] text-white font-bold rounded-full px-6 py-3 text-center hover:bg-[#2B8F90] transition"
+          data-close-menu=""
+          href="/bookappointment"
+          >Book Appointment</a
+        >
+      </li>
+    </ul>
+  </div>
+<!--blog-->
+  <style>
+
+  </style>
+
+  <section class="max-w-screen-xl mx-auto px-6 py-16">
+   <h2 class="text-4xl font-bold text-[#2f9192] mb-12 text-center">
+    Latest from Our Blog
+   </h2>
+   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+    <article class="bg-white shadow-lg rounded-lg overflow-hidden flex flex-col">
+     <img alt="Doctor consulting a patient in a bright hospital room" class="w-full h-48 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/4af9e75b-5146-460d-de87-2fcf87ab274b.jpg" width="600"/>
+     <div class="p-6 flex flex-col flex-grow">
+      <h3 class="text-xl font-semibold mb-3">
+     Monsoon Seasonal Flu: Prevention & Care
+      </h3>
+      <p class="text-gray-700 flex-grow mb-4">
+The monsoon seasonal flu, often referred to as influenza, is a contagious respiratory illness caused by influenza viruses. During the monsoon season, humidity,      </p>
+      <a class="text-[#2f9192] font-semibold hover:underline mt-auto" href="the-monsoon-seasonal-flu-what-you-need-to-know">
+       Read More →
+      </a>
+     </div>
+    </article>
+    <article class="bg-white shadow-lg rounded-lg overflow-hidden flex flex-col">
+     <img alt="Medical team discussing patient care in hospital corridor" class="w-full h-48 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/ad46a547-a819-4100-7a78-46d4c293a31e.jpg" width="600"/>
+     <div class="p-6 flex flex-col flex-grow">
+      <h3 class="text-xl font-semibold mb-3">
+       Meet Our Expert Clinical Team
+      </h3>
+      <p class="text-gray-700 flex-grow mb-4">
+       Discover the highly skilled professionals dedicated to providing exceptional care at Russh Hospitals.
+      </p>
+      <a class="text-[#2f9192] font-semibold hover:underline mt-auto" href="russh-hospital-your-trusted-destination-for-critical-emergency-care.html">
+       Read More →
+      </a>
+     </div>
+    </article>
+    <article class="bg-white shadow-lg rounded-lg overflow-hidden flex flex-col">
+     <img alt="Close-up of surgical instruments on a tray in operating room" class="w-full h-48 object-cover" height="400" src="https://storage.googleapis.com/a1aa/image/402fbe87-c27b-46eb-5e76-20241a949bcc.jpg" width="600"/>
+     <div class="p-6 flex flex-col flex-grow">
+      <h3 class="text-xl font-semibold mb-3">
+   Essential Health Screenings for Women
+      </h3>
+      <p class="text-gray-700 flex-grow mb-4">
+Cervical cancer is preventable with regular screening and HPV vaccination. A Pap smear detects abnormal cells in the cervix, while the HPV test checks for high-risk human papillomavirus strains.      </p>
+    </selection>
+      <a class="text-[#2f9192] font-semibold hover:underline mt-auto" href="womens-health-essential-screenings-and-preventive-measures">
+       Read More →
+      </a>
+     </div>
+    </article>
+   </div>
+  </section>
+
+<!--blogend-->
+<!--footer-->
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+
+  <footer class="bg-[#2f9192] text-white">
+    <div
+      class="max-w-screen-xl mx-auto px-6 py-12 flex flex-col md:flex-row flex-wrap justify-center items-start gap-10 md:gap-16"
+    >
+      <!-- Logo and Quote -->
+      <div class="flex flex-col space-y-4 w-full max-w-xs flex-shrink-0 items-center md:items-start text-center md:text-left">
+        <img
+          alt="Russh Super Speciality Hospital logo in white text on transparent background"
+          class="w-40 max-w-full h-auto"
+          height="50"
+          src="/images/russhlogo.jpg"
+          width="150"
+        />
+        <p class="italic text-sm">
+          "Committed to Excellence in Healthcare"
+        </p>
+        <div class="flex space-x-6 mt-2 justify-center md:justify-start">
+          <a
+            href="https://www.facebook.com/russhhospital"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            class="text-white hover:text-gray-200 transition"
+          >
+            <i class="fab fa-facebook-f fa-lg"></i>
+          </a>
+          <a
+            href="https://twitter.com/russhhospital"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Twitter"
+            class="text-white hover:text-gray-200 transition"
+          >
+            <i class="fab fa-twitter fa-lg"></i>
+          </a>
+          <a
+            href="https://www.instagram.com/russhhospital"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            class="text-white hover:text-gray-200 transition"
+          >
+            <i class="fab fa-instagram fa-lg"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/company/russhhospital"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            class="text-white hover:text-gray-200 transition"
+          >
+            <i class="fab fa-linkedin-in fa-lg"></i>
+          </a>
+          <a
+            href="https://www.youtube.com/@russhsuperspecialityhospital"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+            class="text-white hover:text-gray-200 transition"
+          >
+            <i class="fab fa-youtube fa-lg"></i>
+          </a>
+        </div>
+      </div>
+      <!-- Address -->
+      <div class="w-full max-w-xs flex-shrink-0 text-center md:text-left">
+        <h3
+          class="text-lg font-semibold mb-4 border-b border-white pb-2"
+          id="footer-address"
+        >
+          Address
+        </h3>
+        <address class="not-italic text-sm space-y-2" aria-labelledby="footer-address">
+          <p>
+            <a
+              href="https://goo.gl/maps/8Yq7Yq7Yq7Yq7Yq7Y"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hover:underline"
+            >
+              H.No. 2-181/2/C, Suchitra Circle, Medchal Highway, NH 44,<br />
+              Hyderabad, Telangana - 500067
+            </a>
+          </p>
+          <p>
+            Email:
+            <a
+              href="mailto:info@russhhospital.com"
+              class="hover:underline"
+              >info@russhhospital.com</a
+            >
+          </p>
+          <p>
+            Website:
+            <a
+              href="https://www.russhhospital.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hover:underline"
+              >www.russhhospital.com</a
+            >
+          </p>
+          <p>
+            Phone:
+            <a href="tel:+918886611108" class="hover:underline">888 66 11 108</a>
+          </p>
+          <p>
+            Phone:
+            <a href="tel:+914044441111" class="hover:underline">040 - 4444 1111</a>
+          </p>
+        </address>
+      </div>
+      <!-- Departments -->
+      <div class="w-full max-w-xs flex-shrink-0 text-center md:text-left">
+        <h3
+          class="text-lg font-semibold mb-4 border-b border-white pb-2"
+          id="footer-departments"
+        >
+          Departments
+        </h3>
+        <ul
+          class="text-sm space-y-2 max-h-72 overflow-y-auto pr-2"
+          aria-labelledby="footer-departments"
+        >
+          <li><a href="/departments/neurology" class="hover:underline">Neurology</a></li>
+          <li><a href="/departments/gynaecology-obstetrics" class="hover:underline">gynaecology-obstetrics</a></li>
+          <li><a href="/departments/pediatric" class="hover:underline">Pediatric</a></li>
+          <li><a href="/departments/orthopedics" class="hover:underline">Orthopedics</a></li>
+          <li><a href="/departments/emergency-services" class="hover:underline">Emergency Services</a></li>
+          <li><a href="/departments/general-surgery" class="hover:underline">General Surgery</a></li>
+          <li><a href="/departments/general-medicine" class="hover:underline">General Medicine</a></li>
+          <li><a href="/departments/ent" class="hover:underline">ENT</a></li>
+          <li><a href="/departments/urology" class="hover:underline">Urology</a></li>
+          <li><a href="/departments/pulmonology" class="hover:underline">Pulmonology</a></li>
+          <li><a href="/departments/dermatology" class="hover:underline">Dermatology</a></li>
+          <li><a href="/departments/physiotherapy" class="hover:underline">Physiotherapy</a></li>
+          <li><a href="/departments/endocrinology-diabetology" class="hover:underline">Endocrinology and Diabetology</a></li>
+          <li><a href="/departments/nephrology" class="hover:underline">Nephrology</a></li>
+          <li><a href="/departments/anesthesiology" class="hover:underline">Anesthesiology</a></li>
+          <li><a href="/departments/dentistry" class="hover:underline">Dentistry</a></li>
+          <li><a href="/departments/cardiology" class="hover:underline">Cardiology</a></li>
+          <li><a href="/departments/ophthalmology" class="hover:underline">Ophthalmology</a></li>
+          <li><a href="/departments/radiology-imaging" class="hover:underline">Radiology &amp; Imaging</a></li>
+        </ul>
+      </div>
+    </div>
+     <div
+      class="border-t border-white/50 mt-4 pt-4 text-center text-xs text-white/80 px-6 max-w-screen-xl mx-auto"
+    >
+      © 2025 Russh Super Speciality Hospital. All rights reserved.
+      <br />
+      Design and Developed by
+      <a
+        class="underline hover:text-white"
+        href="https://prodbizsolutions.com"
+        rel="noopener noreferrer"
+        target="_blank"
+        >Prodbizsolutions Private Limited</a
+      >
+    </div>
+  </footer>
+
+
+<!---footer end-->
+<!--navmobilestart-->
+  <script>
+    const carousel = document.getElementById("carousel");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const viewAllBtn = document.getElementById("viewAllBtn");
+
+    // Doctor data for 23 doctors (repeating 4 doctors with unique names for demo)
+    const baseDoctors = [
+      {
+        name: "Dr. C. Kranthi Reddy",
+        Qualification: "MBBS, DGO",
+        desc1: "Consultant Obstetrician & Gynecologist",
+        desc2: "Laparoscopic & Infertility Specialist",
+        img:
+          "https://storage.googleapis.com/a1aa/image/e7182bc8-89bd-4989-1e31-5b0eefd34932.jpg",
+        alt: "Portrait of Dr. C. Kranthi Reddy, female doctor wearing white coat and stethoscope, smiling",
+      },
+      {
+        name: "Dr. D Sunil Reddy",
+        Qualification: "MBBS(SIPMER), MD(Gen Med), DNB (Cardiology)",
+        desc1: "Senior Consultant Interventional Cardiologist",
+        desc2: "",
+        img:
+          "https://storage.googleapis.com/a1aa/image/8e4cfe6b-7d2f-4b28-5f76-9cb2d3f4263d.jpg",
+        alt: "Portrait of Dr. D Sunil Reddy, male doctor wearing white coat and stethoscope, smiling",
+      },
+      {
+        name: "Dr. V. Vamsidhar Reddy",
+        Qualification: "MD (Gen.Med), DM (Gastro),",
+        desc1: "Consultant Medical Gastroenterologist,",
+        desc2: "Hepatologist & Therapeutic Endoscopist",
+        img:
+          "https://storage.googleapis.com/a1aa/image/663f535a-ab3b-4ce6-9eec-abcb2d0bd540.jpg",
+        alt: "Portrait of Dr. V. Vamsidhar Reddy, male doctor wearing white coat and stethoscope, smiling",
+      },
+      {
+        name: "Dr. G. Srihari",
+        Qualification: "MBBS, MS, M.Ch(NIMHANS)",
+        desc1: "Senior Consultant Neurosurgeon",
+        desc2: "Brain & Spine Surgeon",
+        img:
+          "https://storage.googleapis.com/a1aa/image/f741f480-cdf3-40cb-d08a-e760c4dfe282.jpg",
+        alt: "Portrait of Dr. G. Srihari, male doctor wearing white coat, arms crossed, serious expression",
+      },
+    ];
+
+    // Generate 23 doctors by cycling baseDoctors and adding index suffix to names
+    const doctors = [];
+    for (let i = 0; i < 23; i++) {
+      const base = baseDoctors[i % baseDoctors.length];
+      doctors.push({
+        name: base.name + (i >= baseDoctors.length ? ` ${i + 1}` : ""),
+        Qualification: base.Qualification,
+        desc1: base.desc1,
+        desc2: base.desc2,
+        img: base.img,
+        alt: base.alt,
+      });
+    }
+
+    // Create cards and append to carousel
+    function createCard(doc, i) {
+      const card = document.createElement("div");
+      card.className = "card-container flex-shrink-0 snap-center slide-in-left";
+      card.style.animationDelay = (0.1 + i * 0.05) + "s";
+      card.style.userSelect = "none";
+
+      // Width: mobile 90vw, desktop ~calc((100% - 4*24px)/3) to show 3 cards with gaps
+      if (window.innerWidth < 640) {
+        card.style.width = "90vw";
+        card.style.marginLeft = "0.5rem";
+        card.style.marginRight = "0.5rem";
+      } else {
+        card.style.width = "calc((100% - 4 * 24px) / 3)";
+        card.style.marginRight = i === doctors.length - 1 ? "0" : "24px";
+        card.style.marginLeft = "0";
+      }
+
+      card.innerHTML = `
+        <div class="card-image-container">
+          <img
+            alt="${doc.alt}"
+            src="${doc.img}"
+            draggable="false"
+          />
+        </div>
+        <div class="px-4 pt-4 pb-6">
+          <h3 class="text-[#d15a00] font-bold text-sm leading-tight mb-0.5">${doc.name}</h3>
+          <p class="text-xs font-semibold text-gray-600 mb-1">${doc.Qualification}</p>
+          <p class="text-xs text-gray-700 leading-tight">
+            ${doc.desc1}${doc.desc2 ? "<br />" + doc.desc2 : ""}
+          </p>
+          <button
+            class="mt-4 border-4 border-[#2a7d82] text-[#2a7d82] text-xs font-semibold py-2 px-5 rounded flex items-center gap-2 hover:bg-[#2a7d82] hover:text-white transition"
+            type="button"
+          >
+            View Profile <i class="fas fa-arrow-circle-right"></i>
+          </button>
+        </div>
+      `;
+      return card;
+    }
+
+    function renderCards() {
+      carousel.innerHTML = "";
+      doctors.forEach((doc, i) => {
+        carousel.appendChild(createCard(doc, i));
+      });
+    }
+
+    renderCards();
+
+    // Update card widths and margins on resize
+    function updateCardStyles() {
+      const cards = carousel.querySelectorAll(".card-container");
+      cards.forEach((card, i) => {
+        if (window.innerWidth < 640) {
+          card.style.width = "90vw";
+          card.style.marginLeft = "0.5rem";
+          card.style.marginRight = "0.5rem";
+        } else {
+          card.style.width = "calc((100% - 4 * 24px) / 3)";
+          card.style.marginRight = i === cards.length - 1 ? "0" : "24px";
+          card.style.marginLeft = "0";
+        }
+      });
+    }
+    window.addEventListener("resize", () => {
+      updateCardStyles();
+      // Reset scroll to start on resize for better UX
+      carousel.scrollTo({ left: 0, behavior: "smooth" });
+    });
+    updateCardStyles();
+
+    // Calculate scroll amount for 3 cards at a time on desktop, 1 card on mobile
+    function getScrollAmount() {
+      const card = carousel.querySelector(".card-container");
+      if (!card) return 0;
+      const cardStyle = window.getComputedStyle(card);
+      const cardWidth = card.offsetWidth;
+      const marginRight = parseInt(cardStyle.marginRight) || 0;
+      if (window.innerWidth < 640) {
+        // mobile: scroll 1 card width + margin left + margin right
+        const marginLeft = parseInt(cardStyle.marginLeft) || 0;
+        return cardWidth + marginLeft + marginRight;
+      } else {
+        // desktop: scroll 3 cards width + 2 gaps (3 cards + 2 gaps of 24px)
+        return (cardWidth + marginRight) * 3 - marginRight;
+      }
+    }
+
+    prevBtn.addEventListener("click", () => {
+      carousel.scrollBy({ left: -getScrollAmount(), behavior: "smooth" });
+    });
+
+    nextBtn.addEventListener("click", () => {
+      carousel.scrollBy({ left: getScrollAmount(), behavior: "smooth" });
+    });
+
+    // Touch swipe support for mobile
+    let starRussh = 0;
+    let isDragging = false;
+
+    carousel.addEventListener("touchstart", (e) => {
+      starRussh = e.touches[0].clienRussh;
+      isDragging = true;
+    });
+
+    carousel.addEventListener("touchmove", (e) => {
+      if (!isDragging) return;
+      const currenRussh = e.touches[0].clienRussh;
+      const diffX = starRussh - currenRussh;
+      // Threshold to detect swipe
+      if (Math.abs(diffX) > 50) {
+        if (diffX > 0) {
+          // swipe left -> next
+          carousel.scrollBy({ left: getScrollAmount(), behavior: "smooth" });
+        } else {
+          // swipe right -> prev
+          carousel.scrollBy({ left: -getScrollAmount(), behavior: "smooth" });
+        }
+        isDragging = false;
+      }
+    });
+
+    carousel.addEventListener("touchend", () => {
+      isDragging = false;
+    });
+
+    // View All Doctors button scrolls to start and disables carousel buttons and scrolling
+    let allVisible = false;
+    let allDoctorsGrid;
+    viewAllBtn.addEventListener("click", () => {
+      if (!allVisible) {
+        showAllDoctorsGrid();
+        viewAllBtn.textContent = "Hide All Doctors";
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        carousel.style.overflowX = "hidden";
+      } else {
+        hideAllDoctorsGrid();
+        viewAllBtn.textContent = "View All Doctors";
+        prevBtn.disabled = false;
+        nextBtn.disabled = false;
+        carousel.style.overflowX = "hidden";
+      }
+      allVisible = !allVisible;
+    });
+
+    function showAllDoctorsGrid() {
+      if (allDoctorsGrid) {
+        allDoctorsGrid.style.display = "grid";
+        return;
+      }
+      allDoctorsGrid = document.createElement("div");
+      allDoctorsGrid.className =
+        "mt-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8";
+
+      doctors.forEach((doc) => {
+        const card = document.createElement("div");
+        card.className = "border border-custom rounded-3xl overflow-hidden w-full";
+        card.innerHTML = `
+          <div class="card-image-container">
+            <img
+              alt="${doc.alt}"
+              src="${doc.img}"
+              draggable="false"
+            />
+          </div>
+          <div class="px-4 pt-4 pb-6">
+            <h3 class="text-[#d15a00] font-bold text-sm leading-tight mb-0.5">${doc.name}</h3>
+            <p class="text-xs font-semibold text-gray-600 mb-1">${doc.Qualification}</p>
+            <p class="text-xs text-gray-700 leading-tight">
+              ${doc.desc1}${doc.desc2 ? "<br />" + doc.desc2 : ""}
+            </p>
+            <button
+              class="mt-4 border-4 border-[#2a7d82] text-[#2a7d82] text-xs font-semibold py-2 px-5 rounded flex items-center gap-2 hover:bg-[#2a7d82] hover:text-white transition"
+              type="button"
+            >
+              View Profile <i class="fas fa-arrow-circle-right"></i>
+            </button>
+          </div>
+        `;
+        allDoctorsGrid.appendChild(card);
+      });
+
+      carousel.parentNode.appendChild(allDoctorsGrid);
+    }
+
+    function hideAllDoctorsGrid() {
+      if (allDoctorsGrid) {
+        allDoctorsGrid.style.display = "none";
+      }
+    }
+
+    // Slide in header text on scroll
+    function handleScrollAnimation() {
+      const header = document.getElementById("headerText");
+      const rect = header.getBoundingClientRect();
+      if (rect.top < window.innerHeight) {
+        header.style.opacity = "1";
+        header.style.transform = "translateX(0)";
+        header.style.animation = "slideInLeft 0.8s ease forwards";
+        window.removeEventListener("scroll", handleScrollAnimation);
+      }
+    }
+    window.addEventListener("scroll", handleScrollAnimation);
+    // Trigger on load in case already visible
+    handleScrollAnimation();
+  </script>
+<!--doctors end-->
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const mobileMenuBackdrop = document.getElementById("mobile-menu-backdrop");
+    const menuCloseBtn = document.getElementById("menu-close-btn");
+
+    // Open mobile menu
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.remove("-translate-x-full");
+      mobileMenuBackdrop.classList.remove("hidden");
+    });
+
+    // Close mobile menu
+    function closeMobileMenu() {
+      mobileMenu.classList.add("-translate-x-full");
+      mobileMenuBackdrop.classList.add("hidden");
+    }
+
+    menuCloseBtn.addEventListener("click", closeMobileMenu);
+    mobileMenuBackdrop.addEventListener("click", closeMobileMenu);
+
+    // Mobile dropdown toggles
+    const mobileDepartmentsBtn = document.getElementById("mobile-departments-btn");
+    const mobileDepartmentsMenu = document.getElementById("mobile-departments-menu");
+    const mobileDepartmentsIcon = document.getElementById("mobile-departments-icon");
+
+    mobileDepartmentsBtn.addEventListener("click", () => {
+      const isOpen =
+        mobileDepartmentsMenu.style.maxHeight &&
+        mobileDepartmentsMenu.style.maxHeight !== "0px";
+      if (isOpen) {
+        mobileDepartmentsMenu.style.maxHeight = "0";
+        mobileDepartmentsMenu.style.overflow = "hidden";
+        mobileDepartmentsIcon.style.transform = "rotate(0deg)";
+      } else {
+        mobileDepartmentsMenu.style.maxHeight = mobileDepartmentsMenu.scrollHeight + "px";
+        mobileDepartmentsMenu.style.overflow = "visible";
+        mobileDepartmentsIcon.style.transform = "rotate(180deg)";
+      }
+    });
+
+    const mobileMoreBtn = document.getElementById("mobile-more-btn");
+    const mobileMoreIcon = document.getElementById("mobile-more-icon");
+    const mobileMoreMenu = document.getElementById("mobile-more-menu");
+
+    mobileMoreBtn.addEventListener("click", () => {
+      const isOpen =
+        mobileMoreMenu.style.maxHeight && mobileMoreMenu.style.maxHeight !== "0px";
+      if (isOpen) {
+        mobileMoreMenu.style.maxHeight = "0";
+        mobileMoreMenu.style.overflow = "hidden";
+        mobileMoreIcon.style.transform = "rotate(0deg)";
+      } else {
+        mobileMoreMenu.style.maxHeight = mobileMoreMenu.scrollHeight + "px";
+        mobileMoreMenu.style.overflow = "visible";
+        mobileMoreIcon.style.transform = "rotate(180deg)";
+      }
+    });
+
+    // Close mobile menu when clicking any link or button with data-close-menu attribute
+    document.querySelectorAll("[data-close-menu]").forEach((el) => {
+      el.addEventListener("click", () => {
+        closeMobileMenu();
+      });
+    });
+
+    // Desktop dropdown toggle on hover and click for accessibility and clickability
+    const desktopDepartmentsBtn = document.getElementById("desktop-departments-btn");
+    const desktopDepartmentsMenu = document.getElementById("desktop-departments-menu");
+    const desktopMoreBtn = document.getElementById("desktop-more-btn");
+    const desktopMoreMenu = document.getElementById("desktop-more-menu");
+
+    // Show dropdown on hover
+    desktopDepartmentsBtn.parentElement.addEventListener("mouseenter", () => {
+      desktopDepartmentsMenu.classList.remove("invisible", "opacity-0");
+      desktopDepartmentsMenu.classList.add("visible", "opacity-100");
+      desktopDepartmentsBtn.setAttribute("aria-expanded", "true");
+    });
+    desktopDepartmentsBtn.parentElement.addEventListener("mouseleave", () => {
+      // Only hide if not forced open by click
+      if (!desktopDepartmentsBtn.dataset.forceOpen) {
+        desktopDepartmentsMenu.classList.remove("visible", "opacity-100");
+        desktopDepartmentsMenu.classList.add("invisible", "opacity-0");
+        desktopDepartmentsBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+    desktopDepartmentsMenu.addEventListener("mouseenter", () => {
+      desktopDepartmentsMenu.classList.remove("invisible", "opacity-0");
+      desktopDepartmentsMenu.classList.add("visible", "opacity-100");
+      desktopDepartmentsBtn.setAttribute("aria-expanded", "true");
+    });
+    desktopDepartmentsMenu.addEventListener("mouseleave", () => {
+      // Only hide if not forced open by click
+      if (!desktopDepartmentsBtn.dataset.forceOpen) {
+        desktopDepartmentsMenu.classList.remove("visible", "opacity-100");
+        desktopDepartmentsMenu.classList.add("invisible", "opacity-0");
+        desktopDepartmentsBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    desktopMoreBtn.parentElement.addEventListener("mouseenter", () => {
+      desktopMoreMenu.classList.remove("invisible", "opacity-0");
+      desktopMoreMenu.classList.add("visible", "opacity-100");
+      desktopMoreBtn.setAttribute("aria-expanded", "true");
+    });
+    desktopMoreBtn.parentElement.addEventListener("mouseleave", () => {
+      // Only hide if not forced open by click
+      if (!desktopMoreBtn.dataset.forceOpen) {
+        desktopMoreMenu.classList.remove("visible", "opacity-100");
+        desktopMoreMenu.classList.add("invisible", "opacity-0");
+        desktopMoreBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+    desktopMoreMenu.addEventListener("mouseenter", () => {
+      desktopMoreMenu.classList.remove("invisible", "opacity-0");
+      desktopMoreMenu.classList.add("visible", "opacity-100");
+      desktopMoreBtn.setAttribute("aria-expanded", "true");
+    });
+    desktopMoreMenu.addEventListener("mouseleave", () => {
+      // Only hide if not forced open by click
+      if (!desktopMoreBtn.dataset.forceOpen) {
+        desktopMoreMenu.classList.remove("visible", "opacity-100");
+        desktopMoreMenu.classList.add("invisible", "opacity-0");
+        desktopMoreBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    // Toggle dropdown on click for keyboard and mouse users
+    desktopDepartmentsBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isVisible = desktopDepartmentsMenu.classList.contains("visible");
+      if (isVisible) {
+        desktopDepartmentsMenu.classList.remove("visible", "opacity-100");
+        desktopDepartmentsMenu.classList.add("invisible", "opacity-0");
+        desktopDepartmentsBtn.setAttribute("aria-expanded", "false");
+        desktopDepartmentsBtn.dataset.forceOpen = "";
+      } else {
+        desktopDepartmentsMenu.classList.remove("invisible", "opacity-0");
+        desktopDepartmentsMenu.classList.add("visible", "opacity-100");
+        desktopDepartmentsBtn.setAttribute("aria-expanded", "true");
+        desktopDepartmentsBtn.dataset.forceOpen = "true";
+        // Close more dropdown if open
+        desktopMoreMenu.classList.remove("visible", "opacity-100");
+        desktopMoreMenu.classList.add("invisible", "opacity-0");
+        desktopMoreBtn.setAttribute("aria-expanded", "false");
+        desktopMoreBtn.dataset.forceOpen = "";
+      }
+    });
+
+    // When a department link is clicked, close the dropdown
+    desktopDepartmentsMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        desktopDepartmentsMenu.classList.remove("visible", "opacity-100");
+        desktopDepartmentsMenu.classList.add("invisible", "opacity-0");
+        desktopDepartmentsBtn.setAttribute("aria-expanded", "false");
+        desktopDepartmentsBtn.dataset.forceOpen = "";
+      });
+    });
+
+    desktopMoreBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      const isVisible = desktopMoreMenu.classList.contains("visible");
+      if (isVisible) {
+        desktopMoreMenu.classList.remove("visible", "opacity-100");
+        desktopMoreMenu.classList.add("invisible", "opacity-0");
+        desktopMoreBtn.setAttribute("aria-expanded", "false");
+        desktopMoreBtn.dataset.forceOpen = "";
+      } else {
+        desktopMoreMenu.classList.remove("invisible", "opacity-0");
+        desktopMoreMenu.classList.add("visible", "opacity-100");
+        desktopMoreBtn.setAttribute("aria-expanded", "true");
+        desktopMoreBtn.dataset.forceOpen = "true";
+        // Close departments dropdown if open
+        desktopDepartmentsMenu.classList.remove("visible", "opacity-100");
+        desktopDepartmentsMenu.classList.add("invisible", "opacity-0");
+        desktopDepartmentsBtn.setAttribute("aria-expanded", "false");
+        desktopDepartmentsBtn.dataset.forceOpen = "";
+      }
+    });
+
+    // When a more dropdown link is clicked, close the dropdown
+    desktopMoreMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        desktopMoreMenu.classList.remove("visible", "opacity-100");
+        desktopMoreMenu.classList.add("invisible", "opacity-0");
+        desktopMoreBtn.setAttribute("aria-expanded", "false");
+        desktopMoreBtn.dataset.forceOpen = "";
+      });
+    });
+
+    // Close dropdowns if clicking outside
+    document.addEventListener("click", (e) => {
+      if (
+        !desktopDepartmentsBtn.contains(e.target) &&
+        !desktopDepartmentsMenu.contains(e.target)
+      ) {
+        desktopDepartmentsMenu.classList.remove("visible", "opacity-100");
+        desktopDepartmentsMenu.classList.add("invisible", "opacity-0");
+        desktopDepartmentsBtn.setAttribute("aria-expanded", "false");
+        desktopDepartmentsBtn.dataset.forceOpen = "";
+      }
+      if (
+        !desktopMoreBtn.contains(e.target) &&
+        !desktopMoreMenu.contains(e.target)
+      ) {
+        desktopMoreMenu.classList.remove("visible", "opacity-100");
+        desktopMoreMenu.classList.add("invisible", "opacity-0");
+        desktopMoreBtn.setAttribute("aria-expanded", "false");
+        desktopMoreBtn.dataset.forceOpen = "";
+      }
+    });
+
+    // Carousel functionality
+    const slides = [
+      document.getElementById("slide-1"),
+      document.getElementById("slide-2"),
+      document.getElementById("slide-3"),
+    ];
+    let currentSlide = 0;
+    const totalSlides = slides.length;
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.style.opacity = i === index ? "1" : "0";
+        slide.style.zIndex = i === index ? "10" : "0";
+      });
+      currentSlide = index;
+    }
+
+    function nextSlide() {
+      let nextIndex = (currentSlide + 1) % totalSlides;
+      showSlide(nextIndex);
+    }
+
+    function prevSlide() {
+      let prevIndex = (currentSlide - 1 + totalSlides) % totalSlides;
+      showSlide(prevIndex);
+    }
+
+    document.getElementById("next-btn").addEventListener("click", () => {
+      nextSlide();
+      resetAutoSlide();
+    });
+    document.getElementById("prev-btn").addEventListener("click", () => {
+      prevSlide();
+      resetAutoSlide();
+    });
+
+    // Auto slide every 5 seconds
+    let autoSlideInterval = setInterval(nextSlide, 5000);
+
+    function resetAutoSlide() {
+      clearInterval(autoSlideInterval);
+      autoSlideInterval = setInterval(nextSlide, 5000);
+    }
+
+    // Initialize first slide visible
+    showSlide(0);
+
+    // Touch swipe support for carousel
+    const carouselContainer = document.getElementById("carousel-container");
+    let touchStarRussh = 0;
+    let touchEndX = 0;
+
+    carouselContainer.addEventListener(
+      "touchstart",
+      (e) => {
+        touchStarRussh = e.changedTouches[0].screenX;
+      },
+      { passive: true }
+    );
+
+    carouselContainer.addEventListener(
+      "touchend",
+      (e) => {
+        touchEndX = e.changedTouches[0].screenX;
+        handleGesture();
+      },
+      { passive: true }
+    );
+
+    function handleGesture() {
+      const threshold = 50; // Minimum swipe distance in px
+      if (touchEndX < touchStarRussh - threshold) {
+        // Swipe left
+        nextSlide();
+        resetAutoSlide();
+      }
+      if (touchEndX > touchStarRussh + threshold) {
+        // Swipe right
+        prevSlide();
+        resetAutoSlide();
+      }
+    }
+
+    // About section read more toggle
+    const readMoreBtn = document.getElementById("read-more-btn");
+    const aboutMoreText = document.getElementById("about-more-text");
+
+    readMoreBtn.addEventListener("click", () => {
+      const expanded = readMoreBtn.getAttribute("aria-expanded") === "true";
+      if (expanded) {
+        aboutMoreText.classList.add("hidden");
+        readMoreBtn.textContent = "Read More";
+        readMoreBtn.setAttribute("aria-expanded", "false");
+      } else {
+        aboutMoreText.classList.remove("hidden");
+        readMoreBtn.textContent = "Read Less";
+        readMoreBtn.setAttribute("aria-expanded", "true");
+      }
+    });
+  </script>
+</body>
+</html>
